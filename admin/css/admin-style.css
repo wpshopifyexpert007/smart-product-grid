@@ -1,0 +1,147 @@
+/**
+ * Smart Product Grid Admin Styles
+ */
+
+/* Settings Page Layout */
+.spg-settings-container {
+    display: flex;
+    margin-top: 20px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.spg-settings-sidebar {
+    width: 200px;
+    background: #f9f9f9;
+    border-right: 1px solid #e5e5e5;
+}
+
+.spg-settings-content {
+    flex: 1;
+    padding: 20px;
+    min-height: 400px;
+}
+
+/* Tabs Navigation */
+.spg-settings-tabs {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.spg-settings-tabs li {
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid #e5e5e5;
+    cursor: pointer;
+}
+
+.spg-settings-tabs li {
+    display: block;
+    padding: 12px 15px;
+    color: #555;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.spg-settings-tabs li:hover {
+    background: #f1f1f1;
+    color: #0073aa;
+}
+
+.spg-settings-tabs li.active {
+    background: #fff;
+    color: #0073aa;
+    border-left: 4px solid #0073aa;
+    margin-left: -1px;
+}
+
+.spg-settings-tabs li .dashicons {
+    margin-right: 8px;
+    color: #82878c;
+    vertical-align: text-bottom;
+}
+
+.spg-settings-tabs li.active .dashicons,
+.spg-settings-tabs li:hover .dashicons {
+    color: #0073aa;
+}
+
+/* Tab Content */
+.spg-settings-tab {
+    display: none;
+}
+
+.spg-settings-tab.active {
+    display: block;
+}
+
+.spg-settings-tab h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Color Picker */
+.wp-picker-container {
+    display: inline-block;
+}
+
+/* Shortcode Reference */
+.spg-shortcode-reference {
+    background: #f9f9f9;
+    padding: 15px;
+    border: 1px solid #e5e5e5;
+    border-radius: 3px;
+}
+
+.spg-shortcode-reference code {
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 5px 0;
+    background: #f1f1f1;
+    border: 1px solid #e1e1e1;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.spg-shortcode-reference table {
+    margin: 15px 0;
+}
+
+.spg-shortcode-reference table th {
+    text-align: left;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .spg-settings-container {
+        flex-direction: column;
+    }
+    
+    .spg-settings-sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #e5e5e5;
+    }
+    
+    .spg-settings-tabs li {
+        display: inline-block;
+        border-bottom: none;
+        border-right: 1px solid #e5e5e5;
+    }
+    
+    .spg-settings-tabs li.active {
+        border-left: none;
+        border-bottom: 4px solid #0073aa;
+        margin-left: 0;
+        margin-bottom: -1px;
+    }
+    
+    .spg-settings-tabs li .dashicons {
+        display: none;
+    }
+}
